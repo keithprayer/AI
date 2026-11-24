@@ -1,6 +1,6 @@
-# BTC 生态项目监控报告 · 2026-11-23
+# BTC 生态项目监控报告 · 2026-11-24
 
-> 生成时间：2026-11-23 15:39 (UTC+8) ｜ 回看窗口：24h ｜ 监控项目：17 个 ｜ 公告 0 条 ｜ 反馈 6 条 ｜ 告警 1 条
+> 生成时间：2026-11-24 17:54 (UTC+8) ｜ 回看窗口：24h ｜ 监控项目：17 个 ｜ 公告 0 条 ｜ 反馈 2 条 ｜ 告警 3 条
 
 ## 1. 今日核心结论（人工填写）
 
@@ -11,43 +11,47 @@
 
 ## 2. 告警
 
-⚠️ LND 负面反馈占比 100%（5 条样本）
+⚠️ Babylon (BABY) 24h 涨跌 +16.0%
+
+ℹ️ Bitlight Labs (LIGHT) 24h 跑赢 BTC 14.2 个百分点
+
+ℹ️ Babylon (BABY) 24h 跑赢 BTC 18.0 个百分点
 
 ## 3. 代币价格表现
 
-**基准 BTC：** $61,450.00 ｜ 1h 🔴 -0.26% ｜ 24h 🟢 +4.20% ｜ 7d 🔴 -4.57%
+**基准 BTC：** $59,996.00 ｜ 1h 🔴 -0.28% ｜ 24h 🔴 -2.06% ｜ 7d 🔴 -6.95%
 
-**24h 涨幅榜：** ORDI +5.5%、MERL +4.1%、STX +3.8%
+**24h 涨幅榜：** BABY +16.0%、LIGHT +12.2%、DOG +1.3%
 
-**24h 跌幅榜：** DOG -0.6%、LIGHT +2.0%、SATS +3.2%
+**24h 跌幅榜：** MERL -2.3%、CORE -1.2%、SATS +0.0%
 
-### RGB（市值加权 24h：+1.98%）
-
-| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bitlight Labs | LIGHT | $0.192489 | 🔴 -0.42% | 🟢 +1.98% | 🔴 -19.97% | 🔴 -2.22% | $8.29M | $891.62K | 0.11 |
-
-### Runes（市值加权 24h：-0.60%）
+### RGB（市值加权 24h：+12.16%）
 
 | 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| DOG•GO•TO•THE•MOON | DOG | $0.00066497 | 🔴 -0.70% | 🔴 -0.60% | 🔴 -10.68% | 🔴 -4.80% | $66.50M | $364.35K | 0.01 |
+| Bitlight Labs | LIGHT | $0.213433 | 🔴 -1.19% | 🟢 +12.16% | 🔴 -15.42% | 🟢 +14.22% | $9.19M | $4.41M | 0.48 |
 
-### BRC-20 / Ordinals（市值加权 24h：+4.99%）
-
-| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| ORDI | ORDI | $2.59 | 🔴 -0.23% | 🟢 +5.50% | 🔴 -7.02% | 🟢 +1.30% | $54.31M | $7.56M | 0.14 |
-| SATS (1000SATS) | SATS | $7.202e-09 | 🟢 +0.05% | 🟢 +3.16% | 🔴 -4.82% | 🔴 -1.04% | $15.12M | $867.63K | 0.06 |
-
-### BTC L2 / BTCFi（市值加权 24h：+3.83%）
+### Runes（市值加权 24h：+1.35%）
 
 | 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Stacks | STX | $0.256864 | 🔴 -0.84% | 🟢 +3.84% | 🔴 -3.12% | 🔴 -0.37% | $484.17M | $10.54M | 0.02 |
-| Babylon | BABY | $0.00771607 | 🔴 -0.37% | 🟢 +3.66% | 🔴 -7.50% | 🔴 -0.54% | $40.22M | $4.15M | 0.10 |
-| Core DAO | CORE | $0.0102634 | 🟢 +0.53% | 🟢 +3.56% | 🟢 +3.41% | 🔴 -0.64% | $16.07M | $1.72M | 0.11 |
-| Merlin Chain | MERL | $0.0266724 | 🔴 -0.21% | 🟢 +4.06% | 🔴 -9.94% | 🔴 -0.14% | $39.17M | $3.52M | 0.09 |
+| DOG•GO•TO•THE•MOON | DOG | $0.00067423 | 🔴 -0.11% | 🟢 +1.35% | 🔴 -5.71% | 🟢 +3.41% | $67.39M | $460.55K | 0.01 |
+
+### BRC-20 / Ordinals（市值加权 24h：+0.07%）
+
+| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| ORDI | ORDI | $2.61 | 🔴 -0.71% | 🟢 +0.08% | 🔴 -6.06% | 🟢 +2.14% | $54.80M | $10.52M | 0.19 |
+| SATS (1000SATS) | SATS | $7.192e-09 | 🔴 -0.40% | 🟢 +0.02% | 🔴 -4.97% | 🟢 +2.08% | $15.11M | $905.80K | 0.06 |
+
+### BTC L2 / BTCFi（市值加权 24h：+1.65%）
+
+| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Stacks | STX | $0.259239 | 🔴 -0.71% | 🟢 +0.68% | 🔴 -2.12% | 🟢 +2.74% | $488.74M | $14.70M | 0.03 |
+| Babylon | BABY | $0.00894061 | 🔴 -2.45% | 🟢 +15.96% | 🟢 +5.54% | 🟢 +18.01% | $46.63M | $14.07M | 0.30 |
+| Core DAO | CORE | $0.0100946 | 🔴 -1.23% | 🔴 -1.25% | 🟢 +1.11% | 🟢 +0.81% | $15.80M | $3.36M | 0.21 |
+| Merlin Chain | MERL | $0.0259139 | 🔴 -1.85% | 🔴 -2.33% | 🔴 -8.97% | 🔴 -0.27% | $38.08M | $4.17M | 0.11 |
 
 <sub>无可交易代币 / 未配置行情的项目：RGB Protocol (LNP/BP)、RGB Tools / Iris Wallet、USDT on RGB、Taproot Assets (Lightning Labs)、USDT on Lightning (Taproot Assets)、LND、Core Lightning、LDK / Lightning Dev Kit、Breez SDK</sub>
 
@@ -59,25 +63,18 @@
 
 | 项目 | 生态 | 样本 | 正面 | 中性 | 负面 | 平均情绪 |
 |---|---|---:|---:|---:|---:|---|
-| LND | Lightning Network | 5 | 0 | 0 | 5 | -1.00（负面） |
-| Stacks | BTC L2 / BTCFi | 1 | 0 | 1 | 0 | +0.00（中性） |
+| Taproot Assets (Lightning Labs) | Taproot Assets | 1 | 0 | 0 | 1 | -0.50（负面） |
+| LND | Lightning Network | 1 | 0 | 0 | 1 | -1.00（负面） |
 
 ### 热门讨论（按互动量）
 
-- `11-23 12:22` **LND** · GitHub Issue · 互动 1 · 负面：[[lightningnetwork/lnd#11602] [bug]: a fee decrease by the funder untrims HTLCs, the commitment fee rises and signing fails  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11602)
-- `11-23 14:35` **Stacks** · GitHub Issue · 互动 1 · 中性：[[stacks-network/stacks-core#7895] [Flaky Test] tests::signer::v0::reorg::no_revert_to_prior_miner_after_bitcoin_fork  (flaky)](https://github.com/stacks-network/stacks-core/issues/7895)
-- `11-23 12:22` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11604] [bug]: validateFeeRate and MaxFeeRate accept a feerate that SignNextCommitment refuses after an unrevoked fee decrease  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11604)
-- `11-23 12:22` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11603] [bug]: incoming update_add_htlc after a reconnect with a persisted shutdown gets a warning and a disconnect  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11603)
-- `11-23 12:22` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11601] [bug]: update_fee sent after lnd's own shutdown  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11601)
-- `11-23 12:21` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11600] [bug]: taproot channel_reestablish without a usable nonce is rejected before the data-loss mark, so a force close stays allowed  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11600)
+- `11-23 23:08` **Taproot Assets (Lightning Labs)** · GitHub Issue · 互动 0 · 负面：[[lightninglabs/taproot-assets#2393] [bug]: remote force close with a BTC-only HTLC in flight on an asset channel fails with missing exclusion proofs  (bug, tap-channels)](https://github.com/lightninglabs/taproot-assets/issues/2393)
+- `11-24 08:30` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11608] HTLC limits invalidate `channel_update` and leave channel stuck in `channelReadySent`](https://github.com/lightningnetwork/lnd/issues/11608)
 
 ### 负面反馈 / 风险线索
 
-- `11-23 12:22` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11604] [bug]: validateFeeRate and MaxFeeRate accept a feerate that SignNextCommitment refuses after an unrevoked fee decrease  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11604)
-- `11-23 12:22` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11603] [bug]: incoming update_add_htlc after a reconnect with a persisted shutdown gets a warning and a disconnect  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11603)
-- `11-23 12:22` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11602] [bug]: a fee decrease by the funder untrims HTLCs, the commitment fee rises and signing fails  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11602)
-- `11-23 12:22` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11601] [bug]: update_fee sent after lnd's own shutdown  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11601)
-- `11-23 12:21` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11600] [bug]: taproot channel_reestablish without a usable nonce is rejected before the data-loss mark, so a force close stays allowed  (bug, needs triage)](https://github.com/lightningnetwork/lnd/issues/11600)
+- `11-24 08:30` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11608] HTLC limits invalidate `channel_update` and leave channel stuck in `channelReadySent`](https://github.com/lightningnetwork/lnd/issues/11608)
+- `11-23 23:08` **Taproot Assets (Lightning Labs)** · GitHub Issue · 情绪 -0.50：[[lightninglabs/taproot-assets#2393] [bug]: remote force close with a BTC-only HTLC in flight on an asset channel fails with missing exclusion proofs  (bug, tap-channels)](https://github.com/lightninglabs/taproot-assets/issues/2393)
 
 ## 6. 人工研判与跟进（人工填写）
 
@@ -100,7 +97,7 @@
 - usdt-lightning/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=USDT+lightning+%22taproot+assets%22&sort=new&t=week&limit=25
 - lnd/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=lnd+lightning+node&sort=new&t=week&limit=25
 - breez/github-release: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/releases?per_page=5
-- breez/github-issue: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/issues?state=all&sort=created&direction=desc&since=2026-11-22T07%3A39%3A29.226042%2B00%3A00&per_page=20
+- breez/github-issue: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/issues?state=all&sort=created&direction=desc&since=2026-11-23T09%3A54%3A33.717932%2B00%3A00&per_page=20
 - dog/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=DOG+rune+bitcoin&sort=new&t=week&limit=25
 - ordi/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=ORDI+brc20&sort=new&t=week&limit=25
 - stacks/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=Stacks+STX+sBTC&sort=new&t=week&limit=25
