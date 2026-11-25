@@ -1,6 +1,6 @@
-# BTC 生态项目监控报告 · 2026-11-24
+# BTC 生态项目监控报告 · 2026-11-25
 
-> 生成时间：2026-11-24 17:54 (UTC+8) ｜ 回看窗口：24h ｜ 监控项目：17 个 ｜ 公告 0 条 ｜ 反馈 2 条 ｜ 告警 3 条
+> 生成时间：2026-11-25 16:34 (UTC+8) ｜ 回看窗口：24h ｜ 监控项目：17 个 ｜ 公告 0 条 ｜ 反馈 9 条 ｜ 告警 1 条
 
 ## 1. 今日核心结论（人工填写）
 
@@ -11,47 +11,43 @@
 
 ## 2. 告警
 
-⚠️ Babylon (BABY) 24h 涨跌 +16.0%
-
-ℹ️ Bitlight Labs (LIGHT) 24h 跑赢 BTC 14.2 个百分点
-
-ℹ️ Babylon (BABY) 24h 跑赢 BTC 18.0 个百分点
+⚠️ LND 负面反馈占比 83%（6 条样本）
 
 ## 3. 代币价格表现
 
-**基准 BTC：** $59,996.00 ｜ 1h 🔴 -0.28% ｜ 24h 🔴 -2.06% ｜ 7d 🔴 -6.95%
+**基准 BTC：** $59,289.00 ｜ 1h 🔴 -0.77% ｜ 24h 🔴 -1.33% ｜ 7d 🔴 -9.25%
 
-**24h 涨幅榜：** BABY +16.0%、LIGHT +12.2%、DOG +1.3%
+**24h 涨幅榜：** DOG +5.3%、STX +0.1%、MERL -0.4%
 
-**24h 跌幅榜：** MERL -2.3%、CORE -1.2%、SATS +0.0%
+**24h 跌幅榜：** BABY -5.0%、CORE -3.7%、SATS -3.0%
 
-### RGB（市值加权 24h：+12.16%）
-
-| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bitlight Labs | LIGHT | $0.213433 | 🔴 -1.19% | 🟢 +12.16% | 🔴 -15.42% | 🟢 +14.22% | $9.19M | $4.41M | 0.48 |
-
-### Runes（市值加权 24h：+1.35%）
+### RGB（市值加权 24h：-0.78%）
 
 | 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| DOG•GO•TO•THE•MOON | DOG | $0.00067423 | 🔴 -0.11% | 🟢 +1.35% | 🔴 -5.71% | 🟢 +3.41% | $67.39M | $460.55K | 0.01 |
+| Bitlight Labs | LIGHT | $0.210869 | 🔴 -0.42% | 🔴 -0.78% | 🔴 -7.08% | 🟢 +0.55% | $9.06M | $1.71M | 0.19 |
 
-### BRC-20 / Ordinals（市值加权 24h：+0.07%）
-
-| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| ORDI | ORDI | $2.61 | 🔴 -0.71% | 🟢 +0.08% | 🔴 -6.06% | 🟢 +2.14% | $54.80M | $10.52M | 0.19 |
-| SATS (1000SATS) | SATS | $7.192e-09 | 🔴 -0.40% | 🟢 +0.02% | 🔴 -4.97% | 🟢 +2.08% | $15.11M | $905.80K | 0.06 |
-
-### BTC L2 / BTCFi（市值加权 24h：+1.65%）
+### Runes（市值加权 24h：+5.28%）
 
 | 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Stacks | STX | $0.259239 | 🔴 -0.71% | 🟢 +0.68% | 🔴 -2.12% | 🟢 +2.74% | $488.74M | $14.70M | 0.03 |
-| Babylon | BABY | $0.00894061 | 🔴 -2.45% | 🟢 +15.96% | 🟢 +5.54% | 🟢 +18.01% | $46.63M | $14.07M | 0.30 |
-| Core DAO | CORE | $0.0100946 | 🔴 -1.23% | 🔴 -1.25% | 🟢 +1.11% | 🟢 +0.81% | $15.80M | $3.36M | 0.21 |
-| Merlin Chain | MERL | $0.0259139 | 🔴 -1.85% | 🔴 -2.33% | 🔴 -8.97% | 🔴 -0.27% | $38.08M | $4.17M | 0.11 |
+| DOG•GO•TO•THE•MOON | DOG | $0.00070484 | 🟢 +0.45% | 🟢 +5.28% | 🟢 +1.50% | 🟢 +6.61% | $70.48M | $571.38K | 0.01 |
+
+### BRC-20 / Ordinals（市值加权 24h：-1.81%）
+
+| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| ORDI | ORDI | $2.59 | 🔴 -0.41% | 🔴 -1.49% | 🔴 -7.28% | 🔴 -0.16% | $54.47M | $8.89M | 0.16 |
+| SATS (1000SATS) | SATS | $7.044e-09 | 🔴 -0.60% | 🔴 -2.99% | 🔴 -10.05% | 🔴 -1.66% | $14.79M | $636.49K | 0.04 |
+
+### BTC L2 / BTCFi（市值加权 24h：-0.46%）
+
+| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Stacks | STX | $0.260432 | 🔴 -0.61% | 🟢 +0.05% | 🔴 -6.85% | 🟢 +1.38% | $491.05M | $10.89M | 0.02 |
+| Babylon | BABY | $0.00869773 | 🔴 -6.27% | 🔴 -4.96% | 🟢 +3.60% | 🔴 -3.63% | $45.32M | $21.95M | 0.48 |
+| Core DAO | CORE | $0.00981042 | 🔴 -0.74% | 🔴 -3.65% | 🔴 -4.26% | 🔴 -2.32% | $15.36M | $2.55M | 0.17 |
+| Merlin Chain | MERL | $0.0262399 | 🔴 -1.02% | 🔴 -0.36% | 🔴 -8.57% | 🟢 +0.97% | $38.53M | $4.04M | 0.10 |
 
 <sub>无可交易代币 / 未配置行情的项目：RGB Protocol (LNP/BP)、RGB Tools / Iris Wallet、USDT on RGB、Taproot Assets (Lightning Labs)、USDT on Lightning (Taproot Assets)、LND、Core Lightning、LDK / Lightning Dev Kit、Breez SDK</sub>
 
@@ -63,18 +59,31 @@
 
 | 项目 | 生态 | 样本 | 正面 | 中性 | 负面 | 平均情绪 |
 |---|---|---:|---:|---:|---:|---|
-| Taproot Assets (Lightning Labs) | Taproot Assets | 1 | 0 | 0 | 1 | -0.50（负面） |
-| LND | Lightning Network | 1 | 0 | 0 | 1 | -1.00（负面） |
+| LND | Lightning Network | 6 | 0 | 1 | 5 | -0.72（负面） |
+| RGB Tools / Iris Wallet | RGB | 1 | 0 | 0 | 1 | -1.00（负面） |
+| Core Lightning | Lightning Network | 1 | 0 | 1 | 0 | +0.00（中性） |
+| Stacks | BTC L2 / BTCFi | 1 | 0 | 1 | 0 | +0.00（中性） |
 
 ### 热门讨论（按互动量）
 
-- `11-23 23:08` **Taproot Assets (Lightning Labs)** · GitHub Issue · 互动 0 · 负面：[[lightninglabs/taproot-assets#2393] [bug]: remote force close with a BTC-only HTLC in flight on an asset channel fails with missing exclusion proofs  (bug, tap-channels)](https://github.com/lightninglabs/taproot-assets/issues/2393)
-- `11-24 08:30` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11608] HTLC limits invalidate `channel_update` and leave channel stuck in `channelReadySent`](https://github.com/lightningnetwork/lnd/issues/11608)
+- `11-24 19:56` **RGB Tools / Iris Wallet** · GitHub Issue · 互动 0 · 负面：[[RGB-Tools/rgb-lib#137] Shared groundwork for on-chain swaps (#77) and HTLC claims/refunds (#105)](https://github.com/RGB-Tools/rgb-lib/issues/137)
+- `11-25 12:45` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11633] Nightly CI failure  (nightly-failure)](https://github.com/lightningnetwork/lnd/issues/11633)
+- `11-25 08:32` **LND** · GitHub Issue · 互动 0 · 中性：[[lightningnetwork/lnd#11628] discovery: premature message cache grows to 0.7 GB](https://github.com/lightningnetwork/lnd/issues/11628)
+- `11-25 07:22` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11626] discovery: `announcement_signatures` lost when `gossip.announcement-conf > 6`](https://github.com/lightningnetwork/lnd/issues/11626)
+- `11-25 06:06` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11619] sweep: a replaced tx without a sweeper record is rebroadcast on every block, and later replacements miss too](https://github.com/lightningnetwork/lnd/issues/11619)
+- `11-25 05:25` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11618] Failure to reject banned Unicode characters](https://github.com/lightningnetwork/lnd/issues/11618)
+- `11-25 03:06` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11616] funding: incomplete cleanup for failed and timed-out channels](https://github.com/lightningnetwork/lnd/issues/11616)
+- `11-24 21:03` **Core Lightning** · GitHub Issue · 互动 0 · 中性：[[ElementsProject/lightning#9758] CI flake `test_bwatch_outpoint_watch_notifies_lightningd`](https://github.com/ElementsProject/lightning/issues/9758)
+- `11-24 21:42` **Stacks** · GitHub Issue · 互动 0 · 中性：[[stacks-network/stacks-core#7901] Dependency bumps to cut duplicate crates for downstream consumers (Clarinet)](https://github.com/stacks-network/stacks-core/issues/7901)
 
 ### 负面反馈 / 风险线索
 
-- `11-24 08:30` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11608] HTLC limits invalidate `channel_update` and leave channel stuck in `channelReadySent`](https://github.com/lightningnetwork/lnd/issues/11608)
-- `11-23 23:08` **Taproot Assets (Lightning Labs)** · GitHub Issue · 情绪 -0.50：[[lightninglabs/taproot-assets#2393] [bug]: remote force close with a BTC-only HTLC in flight on an asset channel fails with missing exclusion proofs  (bug, tap-channels)](https://github.com/lightninglabs/taproot-assets/issues/2393)
+- `11-24 19:56` **RGB Tools / Iris Wallet** · GitHub Issue · 情绪 -1.00：[[RGB-Tools/rgb-lib#137] Shared groundwork for on-chain swaps (#77) and HTLC claims/refunds (#105)](https://github.com/RGB-Tools/rgb-lib/issues/137)
+- `11-25 12:45` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11633] Nightly CI failure  (nightly-failure)](https://github.com/lightningnetwork/lnd/issues/11633)
+- `11-25 07:22` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11626] discovery: `announcement_signatures` lost when `gossip.announcement-conf > 6`](https://github.com/lightningnetwork/lnd/issues/11626)
+- `11-25 05:25` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11618] Failure to reject banned Unicode characters](https://github.com/lightningnetwork/lnd/issues/11618)
+- `11-25 03:06` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11616] funding: incomplete cleanup for failed and timed-out channels](https://github.com/lightningnetwork/lnd/issues/11616)
+- `11-25 06:06` **LND** · GitHub Issue · 情绪 -0.33：[[lightningnetwork/lnd#11619] sweep: a replaced tx without a sweeper record is rebroadcast on every block, and later replacements miss too](https://github.com/lightningnetwork/lnd/issues/11619)
 
 ## 6. 人工研判与跟进（人工填写）
 
@@ -97,7 +106,7 @@
 - usdt-lightning/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=USDT+lightning+%22taproot+assets%22&sort=new&t=week&limit=25
 - lnd/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=lnd+lightning+node&sort=new&t=week&limit=25
 - breez/github-release: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/releases?per_page=5
-- breez/github-issue: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/issues?state=all&sort=created&direction=desc&since=2026-11-23T09%3A54%3A33.717932%2B00%3A00&per_page=20
+- breez/github-issue: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/issues?state=all&sort=created&direction=desc&since=2026-11-24T08%3A34%3A49.620224%2B00%3A00&per_page=20
 - dog/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=DOG+rune+bitcoin&sort=new&t=week&limit=25
 - ordi/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=ORDI+brc20&sort=new&t=week&limit=25
 - stacks/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=Stacks+STX+sBTC&sort=new&t=week&limit=25
