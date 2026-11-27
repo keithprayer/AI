@@ -1,6 +1,6 @@
-# BTC 生态项目监控报告 · 2026-11-26
+# BTC 生态项目监控报告 · 2026-11-27
 
-> 生成时间：2026-11-26 16:18 (UTC+8) ｜ 回看窗口：24h ｜ 监控项目：17 个 ｜ 公告 3 条 ｜ 反馈 6 条 ｜ 告警 2 条
+> 生成时间：2026-11-27 16:34 (UTC+8) ｜ 回看窗口：24h ｜ 监控项目：17 个 ｜ 公告 2 条 ｜ 反馈 8 条 ｜ 告警 1 条
 
 ## 1. 今日核心结论（人工填写）
 
@@ -11,83 +11,80 @@
 
 ## 2. 告警
 
-ℹ️ Taproot Assets (Lightning Labs) 新版本：[lightninglabs/taproot-assets] v0.8.9
-
-ℹ️ Stacks 新版本：[stacks-network/stacks-core] Release 4.1.0
+ℹ️ Babylon 新版本：[babylonlabs-io/babylon] v4.8.0
 
 ## 3. 代币价格表现
 
-**基准 BTC：** $60,553.00 ｜ 1h 🔴 -0.12% ｜ 24h 🟢 +2.97% ｜ 7d 🔴 -5.02%
+**基准 BTC：** $61,748.00 ｜ 1h 🔴 -0.05% ｜ 24h 🟢 +1.97% ｜ 7d 🔴 -0.60%
 
-**24h 涨幅榜：** BABY +8.0%、SATS +3.5%、CORE +2.2%
+**24h 涨幅榜：** MERL +4.3%、ORDI +2.8%、SATS +2.3%
 
-**24h 跌幅榜：** LIGHT -1.9%、MERL -0.5%、DOG -0.3%
+**24h 跌幅榜：** CORE -3.4%、BABY -1.4%、LIGHT -0.5%
 
-### RGB（市值加权 24h：-1.93%）
-
-| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bitlight Labs | LIGHT | $0.204537 | 🟢 +0.34% | 🔴 -1.93% | 🔴 -13.25% | 🔴 -4.90% | $8.81M | $1.32M | 0.15 |
-
-### Runes（市值加权 24h：-0.34%）
+### RGB（市值加权 24h：-0.54%）
 
 | 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| DOG•GO•TO•THE•MOON | DOG | $0.00070274 | 🔴 -0.13% | 🔴 -0.34% | 🔴 -0.27% | 🔴 -3.31% | $70.29M | $500.95K | 0.01 |
+| Bitlight Labs | LIGHT | $0.203523 | 🔴 -0.27% | 🔴 -0.54% | 🔴 -3.78% | 🔴 -2.51% | $8.76M | $975.85K | 0.11 |
 
-### BRC-20 / Ordinals（市值加权 24h：+2.24%）
-
-| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| ORDI | ORDI | $2.63 | 🟢 +0.64% | 🟢 +1.89% | 🔴 -4.98% | 🔴 -1.08% | $55.28M | $11.06M | 0.20 |
-| SATS (1000SATS) | SATS | $7.258e-09 | 🟢 +0.30% | 🟢 +3.49% | 🔴 -5.52% | 🟢 +0.52% | $15.24M | $821.04K | 0.05 |
-
-### BTC L2 / BTCFi（市值加权 24h：+2.22%）
+### Runes（市值加权 24h：-0.14%）
 
 | 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Stacks | STX | $0.263728 | 🟢 +0.93% | 🟢 +1.86% | 🔴 -5.19% | 🔴 -1.11% | $497.31M | $14.77M | 0.03 |
-| Babylon | BABY | $0.00935663 | 🔴 -5.73% | 🟢 +7.98% | 🟢 +10.26% | 🟢 +5.02% | $48.82M | $23.70M | 0.49 |
-| Core DAO | CORE | $0.00998725 | 🟢 +0.34% | 🟢 +2.24% | 🔴 -2.08% | 🔴 -0.73% | $15.64M | $2.96M | 0.19 |
-| Merlin Chain | MERL | $0.0259828 | 🟢 +0.32% | 🔴 -0.46% | 🔴 -8.25% | 🔴 -3.42% | $38.16M | $2.72M | 0.07 |
+| DOG•GO•TO•THE•MOON | DOG | $0.00070284 | 🟢 +0.42% | 🔴 -0.14% | 🟢 +0.51% | 🔴 -2.11% | $70.24M | $322.59K | 0.00 |
+
+### BRC-20 / Ordinals（市值加权 24h：+2.69%）
+
+| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| ORDI | ORDI | $2.71 | 🔴 -0.08% | 🟢 +2.79% | 🟢 +2.22% | 🟢 +0.82% | $56.94M | $6.59M | 0.12 |
+| SATS (1000SATS) | SATS | $7.436e-09 | 🔴 -0.08% | 🟢 +2.34% | 🔴 -0.40% | 🟢 +0.37% | $15.62M | $519.94K | 0.03 |
+
+### BTC L2 / BTCFi（市值加权 24h：+1.04%）
+
+| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Stacks | STX | $0.266599 | 🟢 +0.21% | 🟢 +1.14% | 🟢 +4.75% | 🔴 -0.83% | $502.69M | $9.39M | 0.02 |
+| Babylon | BABY | $0.00928434 | 🟢 +0.92% | 🔴 -1.36% | 🟢 +9.77% | 🔴 -3.33% | $48.46M | $5.94M | 0.12 |
+| Core DAO | CORE | $0.00965587 | 🟢 +0.39% | 🔴 -3.43% | 🔴 -5.29% | 🔴 -5.40% | $15.14M | $2.54M | 0.17 |
+| Merlin Chain | MERL | $0.0271598 | 🟢 +0.43% | 🟢 +4.33% | 🟢 +3.35% | 🟢 +2.36% | $39.88M | $2.80M | 0.07 |
 
 <sub>无可交易代币 / 未配置行情的项目：RGB Protocol (LNP/BP)、RGB Tools / Iris Wallet、USDT on RGB、Taproot Assets (Lightning Labs)、USDT on Lightning (Taproot Assets)、LND、Core Lightning、LDK / Lightning Dev Kit、Breez SDK</sub>
 
 ## 4. 最新项目公告
 
-### Taproot Assets
-
-- `11-25 17:39` **Taproot Assets (Lightning Labs)** · GitHub Release：[[lightninglabs/taproot-assets] v0.8.9](https://github.com/lightninglabs/taproot-assets/releases/tag/v0.8.9)
-
 ### BTC L2 / BTCFi
 
-- `11-26 00:35` **Stacks** · GitHub Release：[[stacks-network/stacks-core] Release 4.1.0](https://github.com/stacks-network/stacks-core/releases/tag/4.1.0)
-- `11-25 16:40` **Stacks** · 官方博客：[Best Bitcoin Staking Options for Long-Term Holders](https://www.stacks.co/blog/best-bitcoin-staking-options-for-long-term-holders)
+- `11-27 05:14` **Stacks** · 官方博客：[Self-Custodial Bitcoin Borrowing Deep Dive: Borrowing Stablecoins Against Bitcoin](https://www.stacks.co/blog/self-custodial-bitcoin-borrowing-deep-dive-borrowing-stablecoins-against-bitcoin)
+- `11-26 19:12` **Babylon** · GitHub Release：[[babylonlabs-io/babylon] v4.8.0](https://github.com/babylonlabs-io/babylon/releases/tag/v4.8.0)
 
 ## 5. 用户反馈与舆情
 
 | 项目 | 生态 | 样本 | 正面 | 中性 | 负面 | 平均情绪 |
 |---|---|---:|---:|---:|---:|---|
 | LND | Lightning Network | 4 | 0 | 0 | 4 | -1.00（负面） |
-| Taproot Assets (Lightning Labs) | Taproot Assets | 1 | 0 | 0 | 1 | -1.00（负面） |
-| LDK / Lightning Dev Kit | Lightning Network | 1 | 0 | 1 | 0 | +0.00（中性） |
+| Core Lightning | Lightning Network | 2 | 0 | 0 | 2 | -0.75（负面） |
+| Stacks | BTC L2 / BTCFi | 2 | 1 | 1 | 0 | +0.50（正面） |
 
 ### 热门讨论（按互动量）
 
-- `11-25 20:21` **Taproot Assets (Lightning Labs)** · GitHub Issue · 互动 0 · 负面：[[lightninglabs/taproot-assets#2396] tapchannel: report the asset value of an HTLC so the anchor CPFP budget can follow it](https://github.com/lightninglabs/taproot-assets/issues/2396)
-- `11-26 16:01` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11642] [flake]: lnwallet/test/bitcoind.TestLightningWalletBitcoindRPCPolling/spend_unconfirmed_outputs  (test flake)](https://github.com/lightningnetwork/lnd/issues/11642)
-- `11-26 16:01` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11641] [flake]: invoices.TestInvoiceRegistry/MultipleSetHeightExpiry  (test flake)](https://github.com/lightningnetwork/lnd/issues/11641)
-- `11-26 15:54` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11640] [bug]: lnd panics with a nil pointer dereference when etcd is unreachable for more than 30 seconds while a block arrives](https://github.com/lightningnetwork/lnd/issues/11640)
-- `11-26 15:54` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11639] [bug]: wallet stops syncing for good after a block arrives during a short postgres outage](https://github.com/lightningnetwork/lnd/issues/11639)
-- `11-26 06:41` **LDK / Lightning Dev Kit** · GitHub Issue · 互动 0 · 中性：[[lightningdevkit/rust-lightning#4767] `prefer_current_channel` overflows `u64 * 110` during invoice route-hint selection (panic in debug, wrong channel in release)](https://github.com/lightningdevkit/rust-lightning/issues/4767)
+- `11-27 14:30` **Stacks** · GitHub Issue · 互动 1 · 正面：[[stacks-network/stacks-core#7913] [Flaky Test] tests::nakamoto_integrations::nakamoto_attempt_time  (flaky)](https://github.com/stacks-network/stacks-core/issues/7913)
+- `11-27 16:03` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11647] [flake]: invoices.TestInvoiceRegistry/MppPaymentWithOverpayment_Postgres  (test flake)](https://github.com/lightningnetwork/lnd/issues/11647)
+- `11-27 16:03` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11646] [flake]: itest multihop-local_preimage_claim_simple_taproot_final_zero_conf  (test flake)](https://github.com/lightningnetwork/lnd/issues/11646)
+- `11-27 16:03` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11645] [flake]: itest open_psbt_channel_with_unstable_utxos (windows)  (test flake)](https://github.com/lightningnetwork/lnd/issues/11645)
+- `11-27 12:37` **LND** · GitHub Issue · 互动 0 · 负面：[[lightningnetwork/lnd#11644] Nightly CI failure  (nightly-failure)](https://github.com/lightningnetwork/lnd/issues/11644)
+- `11-27 00:35` **Core Lightning** · GitHub Issue · 互动 0 · 负面：[[ElementsProject/lightning#9776] Rebroadcast channel funding transactions until they confirm (peer-broadcast fundings invisible today)](https://github.com/ElementsProject/lightning/issues/9776)
+- `11-27 00:35` **Core Lightning** · GitHub Issue · 互动 0 · 负面：[[ElementsProject/lightning#9775] CI flake `test_delpay_mixed_status`](https://github.com/ElementsProject/lightning/issues/9775)
+- `11-26 23:00` **Stacks** · GitHub Issue · 互动 0 · 中性：[[stacks-network/stacks-core#7911] docs: fix wrong Clarity reference examples](https://github.com/stacks-network/stacks-core/issues/7911)
 
 ### 负面反馈 / 风险线索
 
-- `11-25 20:21` **Taproot Assets (Lightning Labs)** · GitHub Issue · 情绪 -1.00：[[lightninglabs/taproot-assets#2396] tapchannel: report the asset value of an HTLC so the anchor CPFP budget can follow it](https://github.com/lightninglabs/taproot-assets/issues/2396)
-- `11-26 16:01` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11642] [flake]: lnwallet/test/bitcoind.TestLightningWalletBitcoindRPCPolling/spend_unconfirmed_outputs  (test flake)](https://github.com/lightningnetwork/lnd/issues/11642)
-- `11-26 16:01` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11641] [flake]: invoices.TestInvoiceRegistry/MultipleSetHeightExpiry  (test flake)](https://github.com/lightningnetwork/lnd/issues/11641)
-- `11-26 15:54` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11640] [bug]: lnd panics with a nil pointer dereference when etcd is unreachable for more than 30 seconds while a block arrives](https://github.com/lightningnetwork/lnd/issues/11640)
-- `11-26 15:54` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11639] [bug]: wallet stops syncing for good after a block arrives during a short postgres outage](https://github.com/lightningnetwork/lnd/issues/11639)
+- `11-27 16:03` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11647] [flake]: invoices.TestInvoiceRegistry/MppPaymentWithOverpayment_Postgres  (test flake)](https://github.com/lightningnetwork/lnd/issues/11647)
+- `11-27 16:03` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11646] [flake]: itest multihop-local_preimage_claim_simple_taproot_final_zero_conf  (test flake)](https://github.com/lightningnetwork/lnd/issues/11646)
+- `11-27 16:03` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11645] [flake]: itest open_psbt_channel_with_unstable_utxos (windows)  (test flake)](https://github.com/lightningnetwork/lnd/issues/11645)
+- `11-27 12:37` **LND** · GitHub Issue · 情绪 -1.00：[[lightningnetwork/lnd#11644] Nightly CI failure  (nightly-failure)](https://github.com/lightningnetwork/lnd/issues/11644)
+- `11-27 00:35` **Core Lightning** · GitHub Issue · 情绪 -1.00：[[ElementsProject/lightning#9776] Rebroadcast channel funding transactions until they confirm (peer-broadcast fundings invisible today)](https://github.com/ElementsProject/lightning/issues/9776)
+- `11-27 00:35` **Core Lightning** · GitHub Issue · 情绪 -0.50：[[ElementsProject/lightning#9775] CI flake `test_delpay_mixed_status`](https://github.com/ElementsProject/lightning/issues/9775)
 
 ## 6. 人工研判与跟进（人工填写）
 
@@ -110,7 +107,7 @@
 - usdt-lightning/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=USDT+lightning+%22taproot+assets%22&sort=new&t=week&limit=25
 - lnd/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=lnd+lightning+node&sort=new&t=week&limit=25
 - breez/github-release: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/releases?per_page=5
-- breez/github-issue: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/issues?state=all&sort=created&direction=desc&since=2026-11-25T08%3A18%3A07.612171%2B00%3A00&per_page=20
+- breez/github-issue: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/issues?state=all&sort=created&direction=desc&since=2026-11-26T08%3A34%3A47.540554%2B00%3A00&per_page=20
 - dog/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=DOG+rune+bitcoin&sort=new&t=week&limit=25
 - ordi/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=ORDI+brc20&sort=new&t=week&limit=25
 - stacks/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=Stacks+STX+sBTC&sort=new&t=week&limit=25
