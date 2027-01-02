@@ -1,6 +1,6 @@
-# BTC 生态项目监控报告 · 2027-01-01
+# BTC 生态项目监控报告 · 2027-01-02
 
-> 生成时间：2027-01-01 14:55 (UTC+8) ｜ 回看窗口：24h ｜ 监控项目：17 个 ｜ 公告 0 条 ｜ 反馈 1 条 ｜ 告警 0 条
+> 生成时间：2027-01-02 14:16 (UTC+8) ｜ 回看窗口：24h ｜ 监控项目：17 个 ｜ 公告 0 条 ｜ 反馈 0 条 ｜ 告警 0 条
 
 ## 1. 今日核心结论（人工填写）
 
@@ -15,39 +15,39 @@
 
 ## 3. 代币价格表现
 
-**基准 BTC：** $49,342.00 ｜ 1h 🔴 -0.01% ｜ 24h 🔴 -3.29% ｜ 7d 🔴 -0.46%
+**基准 BTC：** $46,984.00 ｜ 1h 🔴 -0.28% ｜ 24h 🔴 -4.37% ｜ 7d 🔴 -4.41%
 
-**24h 涨幅榜：** CORE +2.7%、LIGHT +1.5%、BABY +0.6%
+**24h 涨幅榜：** LIGHT +0.8%、DOG -2.6%、SATS -3.9%
 
-**24h 跌幅榜：** STX -3.8%、SATS -3.2%、MERL -2.0%
+**24h 跌幅榜：** CORE -9.5%、STX -6.5%、ORDI -5.8%
 
-### RGB（市值加权 24h：+1.46%）
-
-| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Bitlight Labs | LIGHT | $0.2704 | 🟢 +0.21% | 🟢 +1.46% | 🟢 +6.22% | 🟢 +4.75% | $11.64M | $1.53M | 0.13 |
-
-### Runes（市值加权 24h：+0.38%）
+### RGB（市值加权 24h：+0.79%）
 
 | 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| DOG•GO•TO•THE•MOON | DOG | $0.00061078 | 🔴 -0.31% | 🟢 +0.38% | 🔴 -2.47% | 🟢 +3.67% | $61.05M | $387.34K | 0.01 |
+| Bitlight Labs | LIGHT | $0.272608 | 🟢 +1.12% | 🟢 +0.79% | 🟢 +6.27% | 🟢 +5.17% | $11.74M | $1.35M | 0.12 |
 
-### BRC-20 / Ordinals（市值加权 24h：-2.06%）
-
-| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
-|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| ORDI | ORDI | $2.23 | 🔴 -0.02% | 🔴 -1.74% | 🔴 -3.83% | 🟢 +1.55% | $46.75M | $5.96M | 0.13 |
-| SATS (1000SATS) | SATS | $5.971e-09 | 🔴 -0.32% | 🔴 -3.23% | 🔴 -2.55% | 🟢 +0.06% | $12.54M | $378.00K | 0.03 |
-
-### BTC L2 / BTCFi（市值加权 24h：-3.12%）
+### Runes（市值加权 24h：-2.63%）
 
 | 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| Stacks | STX | $0.179407 | 🟢 +0.12% | 🔴 -3.77% | 🔴 -5.24% | 🔴 -0.48% | $339.99M | $8.60M | 0.03 |
-| Babylon | BABY | $0.00497868 | 🔴 -0.03% | 🟢 +0.59% | 🔴 -1.69% | 🟢 +3.88% | $28.73M | $3.13M | 0.11 |
-| Core DAO | CORE | $0.00758778 | 🔴 -0.78% | 🟢 +2.74% | 🟢 +26.94% | 🟢 +6.03% | $11.96M | $2.60M | 0.22 |
-| Merlin Chain | MERL | $0.0253508 | 🔴 -0.58% | 🔴 -1.97% | 🔴 -2.86% | 🟢 +1.32% | $38.20M | $1.22M | 0.03 |
+| DOG•GO•TO•THE•MOON | DOG | $0.00059272 | 🔴 -0.39% | 🔴 -2.63% | 🔴 -3.58% | 🟢 +1.74% | $59.30M | $193.90K | 0.00 |
+
+### BRC-20 / Ordinals（市值加权 24h：-5.37%）
+
+| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| ORDI | ORDI | $2.07 | 🔴 -0.27% | 🔴 -5.78% | 🔴 -7.92% | 🔴 -1.41% | $43.45M | $5.85M | 0.13 |
+| SATS (1000SATS) | SATS | $5.687e-09 | 🔴 -0.07% | 🔴 -3.87% | 🔴 -5.95% | 🟢 +0.50% | $11.95M | $483.71K | 0.04 |
+
+### BTC L2 / BTCFi（市值加权 24h：-6.32%）
+
+| 项目 | 代币 | 价格 | 1h | 24h | 7d | 24h vs BTC | 市值 | 24h 成交量 | 量/市值 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Stacks | STX | $0.165783 | 🔴 -0.94% | 🔴 -6.46% | 🔴 -10.09% | 🔴 -2.08% | $314.03M | $6.95M | 0.02 |
+| Babylon | BABY | $0.00468321 | 🔴 -0.07% | 🔴 -4.68% | 🔴 -5.59% | 🔴 -0.30% | $26.99M | $3.79M | 0.14 |
+| Core DAO | CORE | $0.00679012 | 🔴 -1.29% | 🔴 -9.50% | 🔴 -9.08% | 🔴 -5.12% | $10.70M | $2.40M | 0.22 |
+| Merlin Chain | MERL | $0.02395 | 🔴 -0.68% | 🔴 -5.41% | 🔴 -8.63% | 🔴 -1.04% | $36.10M | $956.11K | 0.03 |
 
 <sub>无可交易代币 / 未配置行情的项目：RGB Protocol (LNP/BP)、RGB Tools / Iris Wallet、USDT on RGB、Taproot Assets (Lightning Labs)、USDT on Lightning (Taproot Assets)、LND、Core Lightning、LDK / Lightning Dev Kit、Breez SDK</sub>
 
@@ -57,13 +57,7 @@
 
 ## 5. 用户反馈与舆情
 
-| 项目 | 生态 | 样本 | 正面 | 中性 | 负面 | 平均情绪 |
-|---|---|---:|---:|---:|---:|---|
-| Core Lightning | Lightning Network | 1 | 0 | 1 | 0 | +0.00（中性） |
-
-### 热门讨论（按互动量）
-
-- `12-31 20:08` **Core Lightning** · GitHub Issue · 互动 0 · 中性：[[ElementsProject/lightning#9897] `bkpr-listbalances` is wrong after a restart with a forward in flight](https://github.com/ElementsProject/lightning/issues/9897)
+回看窗口内暂无采集到的用户反馈。
 
 ## 6. 人工研判与跟进（人工填写）
 
@@ -86,7 +80,7 @@
 - usdt-lightning/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=USDT+lightning+%22taproot+assets%22&sort=new&t=week&limit=25
 - lnd/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=lnd+lightning+node&sort=new&t=week&limit=25
 - breez/github-release: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/releases?per_page=5
-- breez/github-issue: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/issues?state=all&sort=created&direction=desc&since=2026-12-31T06%3A55%3A45.929810%2B00%3A00&per_page=20
+- breez/github-issue: HTTPError: 404 Client Error: Not Found for url: https://api.github.com/repos/breez/breez-sdk-liquid/issues?state=all&sort=created&direction=desc&since=2027-01-01T06%3A16%3A53.938281%2B00%3A00&per_page=20
 - dog/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=DOG+rune+bitcoin&sort=new&t=week&limit=25
 - ordi/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=ORDI+brc20&sort=new&t=week&limit=25
 - stacks/reddit: HTTPError: 403 Client Error: Blocked for url: https://www.reddit.com/search.json?q=Stacks+STX+sBTC&sort=new&t=week&limit=25
